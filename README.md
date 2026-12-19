@@ -55,6 +55,7 @@ Viewer:
 pip install pyserial pygame
 python esp32c3usbgpu.py <PORT>
 ```
+`<PORT>` = `COM*` on Windows, `/dev/ttyACM*` or `/dev/USB*`, `/dev/cu.usbmodem...` on macOS.
 
 ## Usage
 
