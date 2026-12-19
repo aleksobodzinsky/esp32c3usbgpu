@@ -53,7 +53,7 @@ Arduino IDE:
 Viewer:
 ```bash
 pip install pyserial pygame
-python esp32c3usbgpu.py COM5 --baud 115200
+python esp32c3usbgpu.py *ESP32-C3 USB port*
 ```
 
 ## Usage
