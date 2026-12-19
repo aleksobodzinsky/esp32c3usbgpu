@@ -178,6 +178,7 @@ void esp32c3usbgpu::triangle(int32_t ax, int32_t ay, int32_t az,
   }
 }
 
+// The cube rotates. It doesn't know it's on a C3. Don't tell it.
 void esp32c3usbgpu::renderCube() {
   clear(rgb565(8, 12, 24));
 
