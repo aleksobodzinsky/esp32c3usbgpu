@@ -52,7 +52,7 @@ Arduino IDE:
 
 Viewer:
 ```bash
-pip install pyserial pygame
+pip install pyserial pygame-ce
 python esp32c3usbgpu.py <PORT>
 ```
 `<PORT>` = `COM*` on Windows, `/dev/ttyACM*` or `/dev/USB*` on Linux, `/dev/cu.usbmodem...` on macOS.
