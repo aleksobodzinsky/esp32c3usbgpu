@@ -3,7 +3,9 @@
 esp32c3usbgpu gpu;
 
 void setup() {
-  Serial.begin(115200);
+  Serial.setTxBufferSize(32768);
+  Serial.setRxBufferSize(4096);
+  Serial.begin(921600);
   delay(500);
   gpu.begin();
 }
